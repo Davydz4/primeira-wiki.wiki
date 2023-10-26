@@ -36,4 +36,4 @@ Escrevendo o nome do emoji entre :
 >[!WARNING]
 > Uma nota de aviso
 
-[Ligação à página da Sintaxe básica](https://github.com/Davydz4/primeira-wiki/wiki/Sintaxe-b%C3%A1sica)
+[Ligação à página da Sintaxe básica](Sintaxe-Básica)
