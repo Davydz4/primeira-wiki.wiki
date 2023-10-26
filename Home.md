@@ -79,3 +79,7 @@ O link para a [Universidade do Algarve][ualg], ou para o [Github][1], ou para o 
 
 ## Imagens
 
+Imagens é como se fossem links, para com um ! no inicio
+
+![](https://www.ualg.pt/sites/default/files/inline-images/estudar_3.png)
+
